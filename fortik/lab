@@ -1,0 +1,8 @@
+host = 185.8.183.102
+port = 4433
+username = gilyarevskiy.n
+password = 12013021Kuza228nik! 
+
+# Безопасность
+trusted-cert = 1297c3142bdfee372608d4d20f419780f0bd4770360f4d30e472ce3412f574b7 
+

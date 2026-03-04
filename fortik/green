@@ -1,0 +1,7 @@
+
+host = green.in-line.ru
+port = 443
+username = intinlineru\int.gilyarevskiy.n
+password = P@ssw0rd$forEqwIr! 
+# Безопасность
+trusted-cert = 2075fea9426ddd9eb2affa6f51c00d24116f4284454383ee45d55b5740a43ad8 
