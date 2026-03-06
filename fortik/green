@@ -1,0 +1,7 @@
+host = green.in-line.ru
+port = 443
+username = intinlineru\int.gilyarevskiy.n
+password = 12013021Nik228Kuza! 
+
+# Безопасность
+trusted-cert = e5274bd33223f50f3dcff2c30ff6083d7e86ed27acfa8de9cb646579c3c4535e 

@@ -1,0 +1,5 @@
+host = 185.152.184.173
+port = 443
+username = rtdc-ext\kgmalakhiev
+password = QWFhXGWQNa8KVw
+trusted-cert = d273b1028a60a95c4573e185104e39a3d74afe36aefa0db2fd191e120d4e1f3b
